@@ -1,7 +1,7 @@
 # 直接给父元素加上class=‘loading’，利用伪类 before 和 after 制作loading动画。
 代码如下：
-`
 
+`
 .gd-table-wrapper.gd-table-loading:before {
     position: absolute;
     content: '';
@@ -13,7 +13,8 @@
     border-radius: .28571429rem;
     z-index: 100;
 }
-
+`
+`
 .gd-table-wrapper.gd-table-loading:after {
     position: absolute;
     content: '';
@@ -35,7 +36,8 @@
     visibility: visible;
     z-index: 101;
 }
-
+`
+`
 @keyframes segment-spin {
     from {
         -webkit-transform: rotate(0);
@@ -47,5 +49,4 @@
         transform: rotate(360deg)
     }
 }
-
 `
